@@ -5,10 +5,6 @@
 [![CiviCRM](https://img.shields.io/badge/CiviCRM-6.15-4AA542?style=flat&logo=civicrm)](https://civicrm.org)
 [![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/gpl-2.0)
 
-[![GitHub stars](https://img.shields.io/github/stars/JuniorDieka/humaconnect?style=social)](https://github.com/JuniorDieka/humaconnect/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/JuniorDieka/humaconnect?style=social)](https://github.com/JuniorDieka/humaconnect/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/JuniorDieka/humaconnect)](https://github.com/JuniorDieka/humaconnect/issues)
-[![GitHub last commit](https://img.shields.io/github/last-commit/JuniorDieka/humaconnect)](https://github.com/JuniorDieka/humaconnect/commits/main)
 
 [![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![Composer](https://img.shields.io/badge/Composer-2.x-885630?style=flat&logo=composer)](https://getcomposer.org/)
@@ -17,9 +13,6 @@
 [![Multi-Lingual](https://img.shields.io/badge/i18n-FR%20%7C%20EN-4285F4?style=flat)](https://github.com/JuniorDieka/humaconnect)
 [![WCAG 2.1 AA](https://img.shields.io/badge/WCAG-2.1%20AA-0078D4?style=flat)](https://www.w3.org/WAI/WCAG21/quickref/)
 
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/JuniorDieka/humaconnect/pulls)
-[![Maintenance](https://img.shields.io/badge/Maintained-yes-green.svg)](https://github.com/JuniorDieka/humaconnect/graphs/commit-activity)
-[![Documentation](https://img.shields.io/badge/Documentation-Complete-success)](https://github.com/JuniorDieka/humaconnect#readme)
 
 A portfolio-quality Drupal 11 + CiviCRM implementation demonstrating enterprise-level humanitarian CRM development. Built for a fictional NGO "Meridian Relief" operating in francophone Africa.
 
@@ -636,26 +629,6 @@ See [LICENSE.txt](LICENSE.txt) for full license text.
 - **CiviCRM:** AGPL-3.0 (if/when installed)
 - **Contrib Modules:** Various (see `composer.json`)
 
----
-
-## 👤 Author
-
-**JuniorDieka**
-
-Portfolio/demonstration project showcasing Drupal 11 + CiviCRM development expertise.
-
-**NOT affiliated with any real humanitarian organization.**
-
-### Why This Project Exists
-
-This repository demonstrates:
-- Senior-level Drupal development skills
-- CiviCRM API4 integration expertise
-- Modern DevOps practices (DDEV, config management)
-- Accessibility and security best practices
-- Clean, documented, production-ready code
-
-Designed for review by technical hiring managers at UN agencies and INGOs.
 
 ---
 

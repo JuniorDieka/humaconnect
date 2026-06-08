@@ -1,0 +1,135 @@
+/**
+ * @file
+ * Dashboard component styles for Active Cases block.
+ */
+
+.active-cases-dashboard {
+  background: var(--bg-primary);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-md);
+  border-bottom: 2px solid var(--color-gray-200);
+}
+
+.dashboard-header h3 {
+  margin: 0;
+  color: var(--color-humanitarian-blue);
+  font-size: var(--font-size-2xl);
+}
+
+.total-cases {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  background: var(--color-humanitarian-blue);
+  color: var(--color-white);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+}
+
+.total-cases .label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.total-cases .count {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+}
+
+.cases-by-status,
+.cases-by-zone {
+  margin-bottom: var(--space-lg);
+}
+
+.cases-by-status:last-child,
+.cases-by-zone:last-child {
+  margin-bottom: 0;
+}
+
+.cases-by-status h4,
+.cases-by-zone h4 {
+  color: var(--text-primary);
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-md);
+}
+
+.cases-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-primary);
+}
+
+.cases-table thead {
+  background: var(--color-gray-100);
+}
+
+.cases-table th {
+  text-align: left;
+  padding: var(--space-sm) var(--space-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid var(--color-gray-300);
+}
+
+.cases-table td {
+  padding: var(--space-sm) var(--space-md);
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+.cases-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.cases-table tbody tr:hover {
+  background: var(--color-gray-50);
+}
+
+.status-count,
+.zone-count {
+  font-weight: var(--font-weight-bold);
+  color: var(--color-humanitarian-blue);
+  text-align: right;
+}
+
+.no-cases {
+  text-align: center;
+  color: var(--text-muted);
+  padding: var(--space-xl);
+  font-style: italic;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+  
+  .total-cases {
+    align-self: stretch;
+    justify-content: space-between;
+  }
+  
+  .cases-table {
+    font-size: var(--font-size-sm);
+  }
+  
+  .cases-table th,
+  .cases-table td {
+    padding: var(--space-xs) var(--space-sm);
+  }
+}

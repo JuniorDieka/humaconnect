@@ -1,0 +1,3 @@
+first_name,last_name,birth_date,displacement_type,country_of_origin,vulnerability_category,protection_concern,camp_settlement
+Test,User1,1990-01-01,IDP,COD,None,,Test Camp
+Test,User2,1991-02-02,Refugee,RWA,Elderly,,Test Settlement

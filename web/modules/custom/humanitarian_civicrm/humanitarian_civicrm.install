@@ -1,0 +1,66 @@
+<?php
+
+/**
+ * @file
+ * Install, update and uninstall functions for the Humanitarian CiviCRM module.
+ */
+
+/**
+ * Implements hook_install().
+ */
+function humanitarian_civicrm_install() {
+  \Drupal::messenger()->addStatus(__FUNCTION__);
+  
+  \Drupal::logger('humanitarian_civicrm')->info('Humanitarian CiviCRM module installed successfully.');
+  
+  // Note: CiviCRM custom field groups and fields would be created here
+  // once CiviCRM is properly installed and configured.
+  // Example: Create Beneficiary custom field group via CiviCRM API4.
+}
+
+/**
+ * Implements hook_uninstall().
+ */
+function humanitarian_civicrm_uninstall() {
+  \Drupal::messenger()->addStatus(__FUNCTION__);
+  
+  \Drupal::logger('humanitarian_civicrm')->info('Humanitarian CiviCRM module uninstalled.');
+  
+  // Clean up configuration.
+  \Drupal::configFactory()->getEditable('humanitarian_civicrm.settings')->delete();
+}
+
+/**
+ * Implements hook_requirements().
+ */
+function humanitarian_civicrm_requirements($phase) {
+  $requirements = [];
+
+  if ($phase === 'runtime') {
+    // Check if CiviCRM is available.
+    $civicrm_available = function_exists('civicrm_initialize');
+    
+    $requirements['humanitarian_civicrm_civicrm'] = [
+      'title' => t('CiviCRM Integration'),
+      'value' => $civicrm_available ? t('Available') : t('Not available'),
+      'severity' => $civicrm_available ? REQUIREMENT_OK : REQUIREMENT_WARNING,
+      'description' => $civicrm_available
+        ? t('CiviCRM is available and can be used by Humanitarian CiviCRM module.')
+        : t('CiviCRM is not detected. Install and enable CiviCRM to use this module\'s full functionality.'),
+    ];
+
+    // Check if Key module is available (recommended for API key storage).
+    $key_module_enabled = \Drupal::moduleHandler()->moduleExists('key');
+    
+    $requirements['humanitarian_civicrm_key'] = [
+      'title' => t('Key Module (Recommended)'),
+      'value' => $key_module_enabled ? t('Enabled') : t('Not enabled'),
+      'severity' => $key_module_enabled ? REQUIREMENT_OK : REQUIREMENT_INFO,
+      'description' => $key_module_enabled
+        ? t('Key module is enabled for secure API key storage.')
+        : t('Key module is not enabled. For better security, install and enable the Key module to store API keys securely.'),
+    ];
+  }
+
+  return $requirements;
+}

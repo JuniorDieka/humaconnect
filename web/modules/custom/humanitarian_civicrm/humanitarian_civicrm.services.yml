@@ -1,0 +1,22 @@
+services:
+  humanitarian_civicrm.beneficiary_service:
+    class: Drupal\humanitarian_civicrm\Service\BeneficiaryService
+    arguments:
+      - '@logger.factory'
+      - '@humanitarian_civicrm.civicrm_api'
+      - '@config.factory'
+      - '@datetime.time'
+
+  humanitarian_civicrm.civicrm_api:
+    class: Drupal\humanitarian_civicrm\Service\CiviCrmApiService
+    arguments:
+      - '@logger.factory'
+
+  humanitarian_civicrm.case_closure_subscriber:
+    class: Drupal\humanitarian_civicrm\EventSubscriber\CiviCrmEventSubscriber
+    arguments:
+      - '@humanitarian_civicrm.civicrm_api'
+      - '@logger.factory'
+      - '@language_manager'
+    tags:
+      - { name: event_subscriber }

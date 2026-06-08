@@ -1,0 +1,10 @@
+humanitarian_civicrm.settings:
+  type: config_object
+  label: 'Humanitarian CiviCRM settings'
+  mapping:
+    api_key:
+      type: string
+      label: 'API Key for REST endpoint authentication'
+    dashboard_cache_lifetime:
+      type: integer
+      label: 'Dashboard cache lifetime in seconds'

@@ -1,0 +1,19 @@
+global-styling:
+  version: 1.0
+  css:
+    theme:
+      css/base/variables.css: {}
+      css/base/typography.css: {}
+      css/layout/responsive.css: {}
+  js: {}
+
+dashboard:
+  version: 1.0
+  css:
+    theme:
+      css/components/dashboard.css: {}
+      css/components/activity-feed.css: {}
+      css/components/case-summary.css: {}
+  js: {}
+  dependencies:
+    - humanitarian_theme/global-styling

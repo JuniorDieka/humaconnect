@@ -1,0 +1,12 @@
+administer humanitarian civicrm:
+  title: 'Administer Humanitarian CiviCRM'
+  description: 'Configure Humanitarian CiviCRM module settings, including API keys.'
+  restrict access: true
+
+access humanitarian api:
+  title: 'Access Humanitarian REST API'
+  description: 'Permission to use the beneficiary registration REST API endpoint.'
+
+view beneficiary dashboard:
+  title: 'View Beneficiary Dashboard'
+  description: 'View the Active Cases Dashboard block and beneficiary statistics.'

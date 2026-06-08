@@ -1,0 +1,53 @@
+<?php
+
+/**
+ * @file
+ * Humanitarian CiviCRM module.
+ *
+ * Provides integration between Drupal 11 and CiviCRM for humanitarian
+ * beneficiary management, including REST API, Drush commands, and custom
+ * blocks for case tracking.
+ */
+
+use Drupal\Core\Routing\RouteMatchInterface;
+
+/**
+ * Implements hook_help().
+ */
+function humanitarian_civicrm_help($route_name, RouteMatchInterface $route_match) {
+  switch ($route_name) {
+    case 'help.page.humanitarian_civicrm':
+      $output = '<h3>' . t('About') . '</h3>';
+      $output .= '<p>' . t('The Humanitarian CiviCRM module provides integration between Drupal and CiviCRM for managing humanitarian beneficiaries, cases, and field activities.') . '</p>';
+      $output .= '<h3>' . t('Features') . '</h3>';
+      $output .= '<dl>';
+      $output .= '<dt>' . t('REST API') . '</dt>';
+      $output .= '<dd>' . t('Provides a REST endpoint at <code>/api/v1/beneficiary/register</code> for mobile field teams to register beneficiaries remotely.') . '</dd>';
+      $output .= '<dt>' . t('Drush Commands') . '</dt>';
+      $output .= '<dd>' . t('Use <code>drush humanitarian:import-csv [file]</code> to bulk-import beneficiary records from CSV files.') . '</dd>';
+      $output .= '<dt>' . t('Active Cases Dashboard') . '</dt>';
+      $output .= '<dd>' . t('Provides a block showing active cases by status and geographic zone.') . '</dd>';
+      $output .= '<dt>' . t('Case Closure Notifications') . '</dt>';
+      $output .= '<dd>' . t('Automatically sends email notifications in the beneficiary\'s preferred language when a case is closed.') . '</dd>';
+      $output .= '</dl>';
+      $output .= '<h3>' . t('Configuration') . '</h3>';
+      $output .= '<p>' . t('Configure the API key and other settings at <a href=":config">Configuration > Humanitarian CiviCRM</a>.', [':config' => '/admin/config/humanitarian/civicrm']) . '</p>';
+      return $output;
+  }
+}
+
+/**
+ * Implements hook_theme().
+ */
+function humanitarian_civicrm_theme($existing, $type, $theme, $path) {
+  return [
+    'active_cases_block' => [
+      'variables' => [
+        'cases_by_status' => [],
+        'cases_by_zone' => [],
+        'total_cases' => 0,
+      ],
+      'template' => 'active-cases-block',
+    ],
+  ];
+}

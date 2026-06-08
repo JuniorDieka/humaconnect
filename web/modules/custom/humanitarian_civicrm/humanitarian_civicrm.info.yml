@@ -1,0 +1,11 @@
+name: 'Humanitarian CiviCRM'
+type: module
+description: 'Custom module integrating CiviCRM with Drupal for humanitarian beneficiary management. Provides REST API, Drush commands, and custom blocks for case management.'
+package: 'Humanitarian'
+core_version_requirement: ^11
+dependencies:
+  - drupal:key
+  - drupal:rest
+  - drupal:serialization
+php: 8.3
+configure: humanitarian_civicrm.settings

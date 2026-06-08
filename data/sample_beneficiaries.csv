@@ -1,0 +1,21 @@
+first_name,last_name,birth_date,displacement_type,country_of_origin,vulnerability_category,protection_concern,camp_settlement
+Jean,Kabila,1985-03-15,IDP,COD,SGBV Survivor|Disabled,,Camp Nguvu
+Marie,Nkunda,1992-07-22,Refugee,RWA,Elderly,,Settlement Amani
+Pierre,Mukendi,2010-11-03,IDP,COD,Unaccompanied Minor,,Camp Nguvu
+Amina,Hassan,1978-05-18,Refugee,SOM,Pregnant or Lactating,,Settlement Baraka
+Joseph,Mutombo,1965-12-30,Returnee,COD,Elderly|Disabled,,Camp Nguvu
+Grace,Uwimana,1988-09-12,IDP,RWA,SGBV Survivor,,Settlement Amani
+Emmanuel,Lubanga,2012-04-25,Refugee,COD,Unaccompanied Minor,Separated from family,Camp Hope
+Fatima,Osman,1995-02-14,IDP,SOM,None,,Settlement Baraka
+Pascal,Kibonge,1980-06-07,Host Community,COD,Disabled,,Village Tumaini
+Esperance,Nyiramana,1970-08-23,Refugee,BDI,Elderly,,Camp Nguvu
+David,Tshisekedi,2008-01-19,IDP,COD,Unaccompanied Minor,Protection referral needed,Settlement Amani
+Awa,Diallo,1990-11-30,Refugee,GIN,Pregnant or Lactating,,Camp Hope
+Claude,Kalala,1975-10-05,Returnee,COD,None,,Village Tumaini
+Sylvie,Mukasonga,1983-03-28,IDP,RWA,SGBV Survivor,Ongoing case management,Camp Nguvu
+Andre,Mwamba,1968-07-11,Refugee,COD,Elderly|Disabled,,Settlement Baraka
+Celestine,Byukusenge,1998-12-09,IDP,BDI,None,,Settlement Amani
+Francois,Ngoy,2011-05-17,Refugee,COD,Unaccompanied Minor|Disabled,,Camp Hope
+Rahma,Mohamed,1987-09-03,IDP,SOM,Pregnant or Lactating,,Camp Nguvu
+Innocent,Bashige,1960-02-26,Host Community,COD,Elderly,,Village Tumaini
+Julienne,Uwera,1993-08-14,Refugee,RWA,None,,Settlement Baraka

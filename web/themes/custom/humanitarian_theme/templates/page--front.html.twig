@@ -1,0 +1,153 @@
+{#
+/**
+ * @file
+ * Custom front page template for Humanitarian Theme.
+ *
+ * Displays a mission statement and login prompt for HumaConnect.
+ */
+#}
+
+<div class="layout-container">
+  <div class="humanitarian-frontpage">
+    <div class="container">
+      <div class="hero-section">
+        <h1 class="hero-title">{{ 'HumaConnect'|t }}</h1>
+        <p class="hero-subtitle">{{ 'Humanitarian Beneficiary & Stakeholder CRM'|t }}</p>
+        
+        <div class="mission-statement">
+          <h2>{{ 'Our Mission'|t }}</h2>
+          <p>
+            {{ 'Supporting humanitarian field teams with a unified system to register beneficiaries, manage cases, track partner relationships, and produce reports in the field.'|t }}
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3>{{ 'Beneficiary Management'|t }}</h3>
+            <p>{{ 'Register and track beneficiaries with custom fields for displacement type, vulnerability categories, and protection concerns.'|t }}</p>
+          </div>
+
+          <div class="feature-card">
+            <h3>{{ 'Case Management'|t }}</h3>
+            <p>{{ 'Manage humanitarian assistance cases with workflows for intake, assessment, active assistance, referral, and closure.'|t }}</p>
+          </div>
+
+          <div class="feature-card">
+            <h3>{{ 'Field Activities'|t }}</h3>
+            <p>{{ 'Log field activities, track partner engagement, and produce reports from the field using tablets and mobile devices.'|t }}</p>
+          </div>
+
+          <div class="feature-card">
+            <h3>{{ 'Multi-Lingual Support'|t }}</h3>
+            <p>{{ 'Interface available in French and English, with notifications sent in beneficiary preferred language.'|t }}</p>
+          </div>
+        </div>
+
+        <div class="login-prompt">
+          {% if logged_in %}
+            <p>{{ 'Welcome back! Access your dashboard to get started.'|t }}</p>
+            <a href="/admin" class="button button--primary">{{ 'Go to Dashboard'|t }}</a>
+          {% else %}
+            <p>{{ 'Staff Login Required'|t }}</p>
+            <a href="/user/login" class="button button--primary">{{ 'Staff Login'|t }}</a>
+          {% endif %}
+        </div>
+      </div>
+
+      <div class="content-region">
+        {{ page.content }}
+      </div>
+    </div>
+  </div>
+  
+  <style>
+    .humanitarian-frontpage {
+      padding: var(--space-2xl) 0;
+    }
+
+    .hero-section {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .hero-title {
+      font-size: var(--font-size-4xl);
+      color: var(--color-humanitarian-blue);
+      margin-bottom: var(--space-md);
+    }
+
+    .hero-subtitle {
+      font-size: var(--font-size-xl);
+      color: var(--text-secondary);
+      margin-bottom: var(--space-2xl);
+    }
+
+    .mission-statement {
+      background: var(--color-gray-50);
+      padding: var(--space-xl);
+      border-radius: var(--radius-lg);
+      margin-bottom: var(--space-2xl);
+    }
+
+    .mission-statement h2 {
+      color: var(--color-humanitarian-blue);
+      margin-bottom: var(--space-md);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: var(--space-lg);
+      margin-bottom: var(--space-2xl);
+    }
+
+    .feature-card {
+      background: var(--bg-primary);
+      border: 1px solid var(--color-gray-200);
+      border-radius: var(--radius-lg);
+      padding: var(--space-lg);
+      text-align: left;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow var(--transition-normal);
+    }
+
+    .feature-card:hover {
+      box-shadow: var(--shadow-md);
+    }
+
+    .feature-card h3 {
+      color: var(--color-humanitarian-blue);
+      font-size: var(--font-size-lg);
+      margin-bottom: var(--space-sm);
+    }
+
+    .login-prompt {
+      background: var(--color-humanitarian-blue);
+      color: var(--color-white);
+      padding: var(--space-xl);
+      border-radius: var(--radius-lg);
+      margin-top: var(--space-2xl);
+    }
+
+    .login-prompt p {
+      margin-bottom: var(--space-md);
+      font-size: var(--font-size-lg);
+    }
+
+    .button--primary {
+      background: var(--color-humanitarian-orange);
+      color: var(--color-white);
+      padding: var(--space-md) var(--space-xl);
+      border-radius: var(--radius-md);
+      text-decoration: none;
+      font-weight: var(--font-weight-semibold);
+      display: inline-block;
+      transition: background-color var(--transition-fast);
+    }
+
+    .button--primary:hover {
+      background: var(--color-humanitarian-orange-dark);
+    }
+  </style>
+</div>

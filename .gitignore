@@ -1,0 +1,95 @@
+# Ignore Composer-installed dependencies
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/libraries/
+/web/profiles/contrib/
+
+# Ignore Drupal settings files (contain credentials)
+/web/sites/*/settings.php
+/web/sites/*/services.yml
+/web/sites/*/settings.local.php
+
+# Ignore CiviCRM settings
+/web/sites/*/civicrm.settings.php
+/web/sites/*/civicrm/
+
+# Ignore user-uploaded files
+/web/sites/default/files/
+/web/sites/default/private/
+
+# Ignore Drupal's auto-generated files
+/web/.csslintrc
+/web/.editorconfig
+/web/.eslintignore
+/web/.eslintrc.json
+/web/.gitattributes
+/web/.ht.router.php
+/web/.htaccess
+/web/INSTALL.txt
+/web/README.md
+/web/autoload.php
+/web/index.php
+/web/robots.txt
+/web/update.php
+/web/web.config
+
+# Ignore DDEV-generated files (keep config)
+/.ddev/.dbimageBuild/
+/.ddev/.ddev-docker-compose-base.yaml
+/.ddev/.ddev-docker-compose-full.yaml
+/.ddev/.homeadditions/
+/.ddev/.webimageBuild/
+/.ddev/addon-metadata/
+/.ddev/apache/
+/.ddev/commands/
+/.ddev/db-build/
+/.ddev/db_snapshots/
+/.ddev/homeadditions/
+/.ddev/mysql/
+/.ddev/nginx_full/
+/.ddev/php/
+/.ddev/providers/
+/.ddev/share-providers/
+/.ddev/traefik/
+/.ddev/web-build/
+/.ddev/web-entrypoint.d/
+/.ddev/xhprof/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# Ignore IDE files
+/.idea/
+/.vscode/
+*.sublime-*
+
+# Ignore log files
+*.log
+/web/sites/*/files/civicrm/ConfigAndLog/
+
+# Ignore PHPUnit cache
+/.phpunit.cache/
+/.phpunit.result.cache
+
+# Keep these directories but ignore contents
+!/config/.gitkeep
+!/data/.gitkeep
+!/scripts/.gitkeep
+!/web/modules/custom/.gitkeep
+!/web/themes/custom/.gitkeep
+
+# Keep custom code
+!/web/modules/custom/**
+!/web/themes/custom/**
+
+# Ignore temporary and sensitive files
+civicrm*.tar.gz
+fix-*.sh
+Project Prompt.md
+temp_check/

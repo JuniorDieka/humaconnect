@@ -1,0 +1,68 @@
+{#
+/**
+ * @file
+ * Template for the Active Cases Dashboard block.
+ *
+ * Available variables:
+ * - cases_by_status: Array of case counts by status.
+ * - cases_by_zone: Array of case counts by geographic zone.
+ * - total_cases: Total number of active cases.
+ */
+#}
+<div class="active-cases-dashboard">
+  <div class="dashboard-header">
+    <h3>{{ 'Active Cases Overview'|t }}</h3>
+    <div class="total-cases">
+      <span class="label">{{ 'Total Active Cases'|t }}:</span>
+      <span class="count">{{ total_cases }}</span>
+    </div>
+  </div>
+
+  {% if cases_by_status is not empty %}
+    <div class="cases-by-status">
+      <h4>{{ 'Cases by Status'|t }}</h4>
+      <table class="cases-table">
+        <thead>
+          <tr>
+            <th>{{ 'Status'|t }}</th>
+            <th>{{ 'Count'|t }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for status, count in cases_by_status %}
+            {% if count > 0 %}
+              <tr>
+                <td class="status-label">{{ status|t }}</td>
+                <td class="status-count">{{ count }}</td>
+              </tr>
+            {% endif %}
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <p class="no-cases">{{ 'No active cases found.'|t }}</p>
+  {% endif %}
+
+  {% if cases_by_zone is not empty %}
+    <div class="cases-by-zone">
+      <h4>{{ 'Cases by Geographic Zone'|t }}</h4>
+      <table class="cases-table">
+        <thead>
+          <tr>
+            <th>{{ 'Zone'|t }}</th>
+            <th>{{ 'Count'|t }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for zone, count in cases_by_zone %}
+            <tr>
+              <td class="zone-label">{{ zone }}</td>
+              <td class="zone-count">{{ count }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% endif %}
+</div>

@@ -1,0 +1,16 @@
+humanitarian_civicrm.settings:
+  path: '/admin/config/humanitarian/civicrm'
+  defaults:
+    _form: '\Drupal\humanitarian_civicrm\Form\SettingsForm'
+    _title: 'Humanitarian CiviCRM Settings'
+  requirements:
+    _permission: 'administer humanitarian civicrm'
+
+humanitarian_civicrm.api.beneficiary_register:
+  path: '/api/v1/beneficiary/register'
+  defaults:
+    _controller: '\Drupal\humanitarian_civicrm\Controller\BeneficiaryRegistrationController::register'
+    _format: 'json'
+  methods: [POST]
+  requirements:
+    _custom_access: '\Drupal\humanitarian_civicrm\Controller\BeneficiaryRegistrationController::access'

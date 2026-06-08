@@ -4,6 +4,7 @@
 [![PHP 8.3](https://img.shields.io/badge/PHP-8.3-777BB4?style=flat&logo=php)](https://www.php.net/)
 [![CiviCRM](https://img.shields.io/badge/CiviCRM-6.15-4AA542?style=flat&logo=civicrm)](https://civicrm.org)
 [![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/gpl-2.0)
+[![CI](https://github.com/JuniorDieka/humaconnect/workflows/CI/badge.svg)](https://github.com/JuniorDieka/humaconnect/actions)
 
 
 [![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/)
